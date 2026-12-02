@@ -208,12 +208,13 @@ We used **Claude** for Deliverable 4 as follows:
 
 No code changed after D4. The final build is the same as commit `f2b1389`. Since then, GenAI was used as follows:
 - **Sathvik:** used Claude to plan his part of the 3-minute demo and to draft his individual write-up. He then rewrote the write-up in his own words. No GenAI was used to write code after D4.
-- **Sieon, Zolo, Charlie:** *[each add one line: what you used GenAI for since D4 (slides, write-up, demo), or "did not use GenAI"]*
+- **Sieon:** used Claude to check the MVP against the final code, compare the D2 spec with the final build, outline the presentation, and draft the individual write-up, then revised the write-up. No GenAI was used to write code after D4.
+- **Zolo, Charlie:** *[each add one line: what you used GenAI for since D4 (slides, write-up, demo), or "did not use GenAI"]*
 
 ## Individual write-ups
 
 - [Sathvik Verma](writeups/sathvik-verma.md)
-- Sieon Lee: `writeups/sieon-lee.md`
+- [Sieon Lee](writeups/sieon-lee.md)
 - Zolo: `writeups/zolo.md`
 - Charlie Horgan: `writeups/charlie-horgan.md`
 
