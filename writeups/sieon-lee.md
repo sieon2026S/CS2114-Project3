@@ -17,5 +17,5 @@ Every controller method follows the same pattern: read the text, call the model,
 
 **6. How did your approach to using GenAI shift across all three projects?**
 *Project 1:* My part was fairly simple, so I didn't use it for code. I mainly used it to understand new concepts and get help with the frontend.
-*Project 2 (Cave-In):* The project was harder and we had little frontend experience, so I relied on it more to build the UI. I also used it to help write test classes and think of cases we needed to test.
+*Project 2:* The project was harder and we had little frontend experience, so I relied on it more to build the UI. I also used it to help write test classes and think of cases we needed to test.
 *Project 3:* I used it to help write `HostController` and the Data and State section of our spec. Seeing my first controller fail to compile taught me that I needed to check GenAI's output in the real project, not just read it. For the final presentation and this write-up, I used it to compare our spec with the final code and to draft, then revised the text myself.
