@@ -204,4 +204,17 @@ We used **Claude** for Deliverable 4 as follows:
 - **Reviewing Zolo's wait-time code:** we asked Claude to run it against the rest of the model. That surfaced the "0 minutes for everyone" case. We added tests for his methods but didn't change his code. The fix is his item in Next Steps.
 - **README:** we asked it to draft this file. We checked the prediction-vs-actual table against the actual code changes, and the test count by running the tests.
 
+## GenAI since D4 (final build)
+
+No code changed after D4. The final build is the same as commit `f2b1389`. Since then, GenAI was used as follows:
+- **Sathvik:** used Claude to plan his part of the 3-minute demo and to draft his individual write-up. He then rewrote the write-up in his own words. No GenAI was used to write code after D4.
+- **Sieon, Zolo, Charlie:** *[each add one line: what you used GenAI for since D4 (slides, write-up, demo), or "did not use GenAI"]*
+
+## Individual write-ups
+
+- [Sathvik Verma](writeups/sathvik-verma.md)
+- Sieon Lee: `writeups/sieon-lee.md`
+- Zolo: `writeups/zolo.md`
+- Charlie Horgan: `writeups/charlie-horgan.md`
+
 The Deliverable 3 reflection and next steps are in this repo's history (commit `7ec3609`).
